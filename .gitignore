@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs (keep repo light; change if you want to commit small samples)
+data/
+outputs/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
