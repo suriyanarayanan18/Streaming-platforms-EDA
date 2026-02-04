@@ -1,6 +1,6 @@
 Streaming Platform User Analysis
 
-Netflix & Amazon Prime — User Behavior Insights
+Netflix & Amazon Prime - User Behavior Insights
 
 Overview
 
